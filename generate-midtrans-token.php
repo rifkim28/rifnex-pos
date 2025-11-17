@@ -59,13 +59,13 @@ try {
     $snapToken = \Midtrans\Snap::getSnapToken($params);
     
     // Log sukses
-    file_put_contents('debug_log.txt', "✅ Snap Token: " . $snapToken . PHP_EOL, FILE_APPEND);
+    file_put_contents('debug_log.txt', "✅ Ini Isi Snap Token: " . $snapToken . PHP_EOL, FILE_APPEND);
     
     // Kirim response JSON
     echo json_encode(["token" => $snapToken, "order_id" => $params['transaction_details']['order_id']]);
 } catch (Exception $e) {
     // Log error
-    file_put_contents('debug_log.txt', "❌ Midtrans Error: " . $e->getMessage() . PHP_EOL, FILE_APPEND);
+    file_put_contents('debug_log.txt', "❌ ini isi Midtrans Error: " . $e->getMessage() . PHP_EOL, FILE_APPEND);
     
     // Kirim error response JSON
     echo json_encode(["error" => $e->getMessage()]);
