@@ -1,0 +1,3 @@
+assets/vendor/** linguist-vendored
+*.min.css linguist-vendored
+*.min.js linguist-vendored
