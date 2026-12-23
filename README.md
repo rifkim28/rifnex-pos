@@ -24,3 +24,21 @@ Standalone Point of Sale (POS) WordPress plugin integrated with WooCommerce for 
 
 ## Live Demo
 - Portfolio: https://rifki.rifnex.com
+
+## Screenshots
+
+### Antarmuka Kasir (`/pos`)
+![Antarmuka Kasir](screenshots/kasir-pos.png)
+
+### Antarmuka Midtrans (`/pos`)
+![Antarmuka Midtrans](screenshots/midtrans-pos.png)
+
+### Laporan Penjualan
+![Laporan Penjualan](screenshots/laporan-pos.png)
+
+### Dashboard Plugin 
+![Laporan Penjualan](screenshots/wp-plugin=setting1.png)
+
+### Dashboard Plugin Setting
+![Laporan Penjualan](screenshots/wp-plugin=setting2.png)
+
