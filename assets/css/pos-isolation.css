@@ -1,0 +1,60 @@
+/* POS Theme Isolation Layer */
+.pos-isolated-mode {
+    all: initial !important;
+    display: block !important;
+}
+
+.pos-isolated-mode *:not(.pos-container-frontend *):not(.pos-sidebar):not(.pos-main-wrapper):not(.pos-header):not(.pos-main-content) {
+    all: unset !important;
+    display: none !important;
+    visibility: hidden !important;
+    opacity: 0 !important;
+    pointer-events: none !important;
+    position: absolute !important;
+    z-index: -9999 !important;
+}
+
+/* Reset any theme container that might wrap our content */
+.pos-isolated-mode #page,
+.pos-isolated-mode .site,
+.pos-isolated-mode #main,
+.pos-isolated-mode #primary,
+.pos-isolated-mode .content-area {
+    all: initial !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+/* Force our POS container to be top-level */
+.pos-container-frontend {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100vh !important;
+    z-index: 999999 !important;
+    background: var(--bg, #f5e9dc) !important;
+    overflow: hidden !important;
+}
+
+/* Reset any theme overlay/backdrop */
+.pos-isolated-mode .modal-backdrop,
+.pos-isolated-mode .overlay,
+.pos-isolated-mode .site-overlay {
+    display: none !important;
+}
+
+/* Ensure theme doesn't add scrollbars */
+.pos-isolated-mode html,
+.pos-isolated-mode body {
+    overflow: hidden !important;
+    height: 100% !important;
+    width: 100% !important;
+    position: fixed !important;
+}

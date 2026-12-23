@@ -1,0 +1,632 @@
+/* ==================================================
+   POS ADMIN DASHBOARD – PREMIUM STYLE
+================================================== */
+
+.wrap.rifnex-pos-admin {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --border: #e5e7eb;
+    --text: #0f172a;
+    --muted: #64748b;
+    --primary: #4f46e5;
+    --success: #16a34a;
+
+    background: var(--bg);
+    padding: 24px;
+}
+
+/* Header */
+.rifnex-pos-admin h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.rifnex-pos-admin h1 i {
+    color: var(--primary);
+}
+
+.rifnex-pos-subtitle {
+    margin-top: 6px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* ==================================================
+   DASHBOARD GRID
+================================================== */
+
+.rifnex-pos-dashboard {
+    margin-top: 28px;
+    display: grid;
+    grid-template-columns: 2.2fr 1fr;
+    gap: 24px;
+}
+
+@media (max-width: 1100px) {
+    .rifnex-pos-dashboard {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==================================================
+   CARD BASE
+================================================== */
+
+.rifnex-pos-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 10px 28px rgba(15, 23, 42, 0.04);
+}
+
+.rifnex-pos-card h2,
+.rifnex-pos-card h3 {
+    margin-top: 0;
+    font-weight: 600;
+    color: var(--text);
+}
+
+/* ==================================================
+   MAIN CARD
+================================================== */
+
+.rifnex-pos-card-main .desc {
+    margin: 12px 0 20px;
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 520px;
+}
+
+.rifnex-pos-card-main .button-hero {
+    background: var(--primary);
+    border: none;
+    font-size: 15px;
+    padding: 10px 22px;
+    border-radius: 10px;
+    box-shadow: 0 6px 18px rgba(79,70,229,.25);
+}
+
+.rifnex-pos-card-main .button-hero:hover {
+    background: #4338ca;
+}
+
+/* ==================================================
+   FEATURE LIST
+================================================== */
+
+.rifnex-pos-features {
+    margin-top: 24px;
+    padding: 0;
+    list-style: none;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px 18px;
+}
+
+.rifnex-pos-features li {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--text);
+    line-height: 1.4;
+}
+
+.rifnex-pos-features i {
+    color: var(--success);
+    font-size: 16px;
+    margin-top: 2px;
+}
+
+/* ==================================================
+   SIDE CARD
+================================================== */
+
+.rifnex-pos-card-side {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.rifnex-pos-card-side h3 {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.rifnex-pos-card-side h3 i {
+    color: var(--primary);
+}
+
+/* Info table */
+.rifnex-pos-info-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.rifnex-pos-info-table td {
+    padding: 10px 0;
+    font-size: 14px;
+    border-bottom: 1px solid var(--border);
+}
+
+.rifnex-pos-info-table tr:last-child td {
+    border-bottom: none;
+}
+
+.rifnex-pos-info-table td:first-child {
+    color: var(--muted);
+    width: 45%;
+}
+
+/* Settings button */
+.rifnex-pos-card-side .button {
+    align-self: flex-start;
+    margin-top: 6px;
+}
+
+/* ==================================================
+   FOOTER
+================================================== */
+
+.rifnex-pos-footer-note {
+    margin-top: 40px;
+    padding-top: 18px;
+    border-top: 1px solid var(--border);
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+
+/* ==================================================
+   POS SETTINGS – PREMIUM SAAS STYLE
+================================================== */
+
+.wrap.woocommerce {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --border: #e5e7eb;
+    --text: #0f172a;
+    --muted: #64748b;
+    --primary: #4f46e5;
+    --soft: #f1f5f9;
+}
+
+/* ==================================================
+   TAB NAVIGATION (Woo-like, refined)
+================================================== */
+
+.woocommerce .nav-tab-wrapper {
+    margin-bottom: 26px;
+    border-bottom: 1px solid var(--border);
+}
+
+.woocommerce .nav-tab {
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.woocommerce .nav-tab-active {
+    background: var(--card);
+    border-bottom-color: var(--card);
+    font-weight: 600;
+}
+
+/* ==================================================
+   SETTINGS LAYOUT
+================================================== */
+
+.rifnex-pos-settings-container {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 26px;
+    margin-top: 24px;
+}
+
+@media (max-width: 1200px) {
+    .rifnex-pos-settings-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ==================================================
+   FORM CARD
+================================================== */
+
+.rifnex-pos-settings-form {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 26px;
+    box-shadow: 0 10px 28px rgba(15,23,42,.04);
+}
+
+.rifnex-pos-settings-form .form-table {
+    margin-top: 0;
+}
+
+.rifnex-pos-settings-form th {
+    width: 220px;
+    padding-top: 18px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+.rifnex-pos-settings-form input[type="text"],
+.rifnex-pos-settings-form textarea {
+    width: 100%;
+    max-width: 420px;
+    border-radius: 8px;
+}
+
+.rifnex-pos-settings-form textarea {
+    resize: vertical;
+}
+
+.rifnex-pos-settings-form .description {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 6px;
+}
+
+/* Focus */
+.rifnex-pos-settings-form input:focus,
+.rifnex-pos-settings-form textarea:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 1px var(--primary);
+}
+
+/* ==================================================
+   LOGO UPLOADER
+================================================== */
+
+#rifnex-pos-upload-logo {
+    margin-top: 8px;
+}
+
+#rifnex-pos-logo-preview img {
+    margin-top: 12px;
+    max-height: 64px;
+    padding: 8px;
+    background: #fff;
+    border-radius: 10px;
+    border: 1px dashed var(--border);
+    transition: all .25s ease;
+}
+
+#rifnex-pos-logo-preview img:hover {
+    box-shadow: 0 8px 20px rgba(0,0,0,.12);
+}
+
+/* ==================================================
+   PREVIEW CARD
+================================================== */
+
+.rifnex-pos-settings-preview {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    box-shadow: 0 10px 28px rgba(15,23,42,.04);
+    position: sticky;
+    top: 32px;
+}
+
+.rifnex-pos-settings-preview h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.rifnex-pos-settings-preview .description {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 14px;
+}
+
+/* Receipt box */
+.receipt-preview-container {
+    background: var(--soft);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 16px;
+}
+
+#rifnex-pos-receipt-preview {
+    max-height: 460px;
+    overflow-y: auto;
+}
+
+/* Receipt scale */
+.receipt-preview {
+    transform: scale(.88);
+    transform-origin: top center;
+    margin: -6px auto;
+}
+
+/* ==================================================
+   NOTES
+================================================== */
+
+.preview-notes {
+    margin-top: 18px;
+    padding: 14px 16px;
+    background: #fff7ed;
+    border-left: 4px solid #f59e0b;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+.preview-notes p {
+    margin: 0 0 6px;
+    font-weight: 600;
+}
+
+.preview-notes ul {
+    margin: 6px 0 0 18px;
+}
+
+.preview-notes li {
+    margin-bottom: 4px;
+}
+
+/* ==================================================
+   PAYMENT TAB – SAAS PREMIUM STYLE
+================================================== */
+
+.rifnex-pos-settings-wrapper form {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    padding: 28px;
+    max-width: 760px;
+    box-shadow: 0 10px 24px rgba(0,0,0,.04);
+}
+
+/* Table reset */
+.rifnex-pos-settings-wrapper .form-table {
+    margin-top: 0;
+    border-collapse: separate;
+    border-spacing: 0 18px;
+}
+
+.rifnex-pos-settings-wrapper .form-table th {
+    width: 220px;
+    font-weight: 600;
+    font-size: 14px;
+    color: #111827;
+    vertical-align: middle;
+}
+
+.rifnex-pos-settings-wrapper .form-table td {
+    vertical-align: middle;
+}
+
+/* ==================================================
+   INPUT STYLE
+================================================== */
+
+.rifnex-pos-settings-wrapper input[type="text"],
+.rifnex-pos-settings-wrapper input[type="password"],
+.rifnex-pos-settings-wrapper select {
+    width: 100%;
+    max-width: 420px;
+    padding: 10px 14px;
+    font-size: 14px;
+    border-radius: 10px;
+    border: 1px solid #d1d5db;
+    background: #f9fafb;
+    color: #6b7280;
+}
+
+/* Disabled feel (premium lock) */
+.rifnex-pos-settings-wrapper input:disabled,
+.rifnex-pos-settings-wrapper select:disabled {
+    background: #f3f4f6;
+    border-style: dashed;
+    cursor: not-allowed;
+}
+
+/* Placeholder */
+.rifnex-pos-settings-wrapper input::placeholder {
+    color: #9ca3af;
+}
+
+/* ==================================================
+   DESCRIPTION TEXT
+================================================== */
+
+.rifnex-pos-settings-wrapper .description {
+    font-size: 13px;
+    color: #6b7280;
+    margin-top: 6px;
+}
+
+/* Pro notice */
+.rifnex-pos-settings-wrapper > .description {
+    margin-top: 24px;
+    padding: 14px 16px;
+    background: #f8fafc;
+    border-left: 4px solid #6366f1;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #374151;
+}
+
+/* ==================================================
+   TAB HEADER – SAAS STYLE
+================================================== */
+
+.woo-nav-tab-wrapper {
+    margin-bottom: 26px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.woo-nav-tab-wrapper .nav-tab {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid transparent;
+    padding: 10px 18px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #6b7280;
+    margin-right: 6px;
+}
+
+.woo-nav-tab-wrapper .nav-tab:hover {
+    color: #111827;
+}
+
+.woo-nav-tab-wrapper .nav-tab-active {
+    color: #4f46e5;
+    font-weight: 600;
+    border-bottom-color: #4f46e5;
+    background: transparent;
+}
+
+/* ==================================================
+   SMALL UX POLISH
+================================================== */
+
+.rifnex-pos-settings-wrapper select {
+    appearance: none;
+    background-image:
+        linear-gradient(45deg, transparent 50%, #6b7280 50%),
+        linear-gradient(135deg, #6b7280 50%, transparent 50%);
+    background-position:
+        calc(100% - 20px) calc(50% - 3px),
+        calc(100% - 15px) calc(50% - 3px);
+    background-size: 5px 5px;
+    background-repeat: no-repeat;
+}
+
+.wrap.rifnex-pos-admin .card-m {
+    margin-top: 30px;
+    padding: 20px 22px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+/* Title */
+.wrap.rifnex-pos-admin .card-m h3 {
+    margin: 0 0 10px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--text);
+}
+
+/* Paragraph */
+.wrap.rifnex-pos-admin .card-m p {
+    margin: 8px 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--muted);
+}
+
+.wrap.rifnex-pos-admin .card-m p strong {
+    color: var(--text);
+    font-weight: 600;
+}
+
+/* Ordered list */
+.wrap.rifnex-pos-admin .card-m ol {
+    margin: 10px 0 12px 18px;
+    padding: 0;
+}
+
+.wrap.rifnex-pos-admin .card-m ol li {
+    margin-bottom: 6px;
+    font-size: 13px;
+    line-height: 1.6;
+    color: var(--text);
+}
+
+/* Links */
+.wrap.rifnex-pos-admin .card-m a {
+    color: var(--primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.wrap.rifnex-pos-admin .card-m a:hover {
+    text-decoration: underline;
+}
+
+/* Code block (Webhook URL) */
+.wrap.rifnex-pos-admin .card-m code {
+    display: inline-block;
+    margin-top: 4px;
+    padding: 4px 8px;
+    font-size: 12px;
+    background: #f1f5f9;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: ui-monospace, SFMono-Regular, Menlo,
+}
+    
+/* ==================================================
+   PASSWORD TOGGLE STYLE
+================================================== */
+
+.rifnex-password-toggle {
+    position: relative;
+    display: inline-block;
+    max-width: 420px;
+    width: 100%;
+}
+
+.rifnex-password-toggle input[type="text"],
+.rifnex-password-toggle input[type="password"] {
+    padding-right: 40px !important;
+    width: 100% !important;
+    box-sizing: border-box;
+}
+
+.rifnex-password-toggle-btn {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 0;
+    margin: 0;
+    font-size: 16px;
+    color: var(--muted);
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color 0.2s ease;
+}
+
+.rifnex-password-toggle-btn:hover {
+    color: var(--text);
+}
+
+.rifnex-password-toggle-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.2);
+    border-radius: 4px;
+}
+
+.rifnex-password-toggle-btn:active {
+    transform: translateY(-50%) scale(0.95);
+}
+
+
+
+
+
+

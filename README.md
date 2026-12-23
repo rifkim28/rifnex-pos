@@ -1,20 +1,26 @@
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
-![PHP](https://img.shields.io/badge/php-%3E%3D8.0-777bb4.svg)
-![Midtrans](https://img.shields.io/badge/Midtrans-SNAP-orange.svg)
+# POS System by Rifnex (RIFNEX POS)
 
-# Midtrans Integration Demo
+Standalone Point of Sale (POS) WordPress plugin integrated with WooCommerce for retail and cafe operations.
 
-_Sebuah contoh integrasi payment gateway Midtrans menggunakan PHP & Snap JS_
+## Key Features
+- **WooCommerce Integration:** Real-time product catalog, stock validation, and order syncing.
+- **Standalone POS Interface (`/pos`):** Clean, mobile-responsive cashier UI with Coffee & Light themes and hidden WP admin bar.
+- **Payments:** Cash (with automatic change calculation) and Midtrans Snap/QRIS with SHA-512 webhook verification.
+- **Thermal Receipt Printing:** Customizable 58mm receipt layout with store info and logo preview.
+- **Sales Reporting:** Date-range filters, Chart.js analytics, and CSV/PDF export.
+- **Role-Based Access:** Dedicated `kasir` role locked to `/pos`, plus `shop_manager` access to POS settings.
 
-## 🔍 Fitur
-- Halaman checkout responsive (HTML + CSS)
-- Integrasi **Snap** (client‑side) & **Server API** (PHP)
-- Contoh webhook callback & server notification
-- Sandbox mode dengan test credentials
+## Tech Stack
+- PHP 7.4+ / WordPress 6.0+ / WooCommerce
+- MySQL (custom `wp_custom_orders` reporting table)
+- JavaScript (jQuery, AJAX, Chart.js, jsPDF)
+- Midtrans Snap & Core API
 
-## Screenshoot Sistem 
-- SNAP PEMBAYARAN
-  ![Deskripsi alternatif](images/midtrans.JPG)
+## Installation
+1. Upload the `rifnex-pos` folder to `/wp-content/plugins/`.
+2. Activate the plugin through the **Plugins** menu in WordPress (requires WooCommerce).
+3. Configure store info, Midtrans keys, and theme under **POS System → Settings**.
+4. Open `/pos` to launch the cashier interface.
 
-## lIVE DEMO 
-🔗 [Live Demo](https://rewebid.com/tes/)
+## Live Demo
+- Portfolio: https://rifki.rifnex.com
