@@ -37,8 +37,8 @@ Standalone Point of Sale (POS) WordPress plugin integrated with WooCommerce for 
 ![Laporan Penjualan](screenshots/laporan-pos.png)
 
 ### Dashboard Plugin 
-![Laporan Penjualan](screenshots/wp-plugin=setting1.png)
+![Laporan Penjualan](screenshots/wp-plugin-setting1.png)
 
 ### Dashboard Plugin Setting
-![Laporan Penjualan](screenshots/wp-plugin=setting2.png)
+![Laporan Penjualan](screenshots/wp-plugin-setting2.png)
 
